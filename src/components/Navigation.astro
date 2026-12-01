@@ -1,0 +1,40 @@
+---
+import { sitePath } from "../site-path.js";
+
+const { pageId } = Astro.props;
+---
+
+<header class="site-explorer">
+  <div class="explorer-brand">
+    <p class="site-name">
+      <a href={sitePath("/")} aria-label="Hieu Le">
+        <img class="brand-avatar" src={sitePath("/assets/images/hieu-avatar.png")} width="44" height="44" alt="" />
+        <span class="brand-name"><span class="straight-h">H</span>ieu Le<span class="brand-dot" aria-hidden="true">.</span></span>
+      </a>
+    </p>
+  </div>
+  <details class="explorer-panel" open>
+    <summary class="explorer-title" aria-label="Site explorer"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span> EXPLORER</summary>
+    <nav aria-label="Main navigation" class="explorer-tree">
+      <details class="explorer-folder" open>
+        <summary>portfolio/</summary>
+        <ul>
+          <li><a href={sitePath("/")} aria-current={pageId === "index" ? "page" : undefined}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Home</a></li>
+          <li><a href={pageId === "index" ? "#about" : sitePath("/#about")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>About me</a></li>
+          <li><a href={sitePath("/projects.html")} aria-current={pageId === "projects" ? "page" : undefined}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Projects</a></li>
+          <li><a href={sitePath("/contact.html")} aria-current={pageId === "contact" ? "page" : undefined}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Contact</a></li>
+        </ul>
+      </details>
+      <details class="explorer-folder" open>
+        <summary>coursework/</summary>
+        <ul>
+          <li><a href={sitePath("/experiments.html")} aria-current={pageId === "experiments" ? "page" : undefined}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Experiments</a></li>
+        </ul>
+      </details>
+    </nav>
+  </details>
+  <div class="explorer-bottom">
+    <button class="theme-toggle button-secondary" type="button" hidden>Switch to dark theme</button>
+    <p class="explorer-social"><a href="https://github.com/hieule314">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/hieule314/">LinkedIn <span aria-hidden="true">↗</span></a></p>
+  </div>
+</header>

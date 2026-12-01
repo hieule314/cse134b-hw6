@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sitePath } from "../site-path.js";
+---
+
+<BaseLayout
+  pageId="form-no-js"
+  title="HTML form demo | Hieu Le"
+  description="HTML form demo from Hieu Le's CSE 134B experiments."
+>
+  <h1>HTML form demo</h1>
+  <p><a href={sitePath("/experiments.html")}>Back to Experiments</a></p>
+  <p id="form-instructions">
+    All fields are required. Use sample contact information: this demo sends
+    your entries to httpbin, which displays them on a results page.
+    A dashed border marks a field that needs correction after validation.
+  </p>
+
+  <form
+    class="contact-form"
+    action="https://httpbin.org/post"
+    method="post"
+    aria-describedby="form-instructions"
+  >
+    <div class="form-field">
+      <label for="name">Name (required)</label>
+      <p class="field-hint" id="name-hint">
+        Enter 1–100 characters. Names in any language are welcome.
+      </p>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        autocomplete="name"
+        minlength="1"
+        maxlength="100"
+        aria-describedby="name-hint"
+        required
+      />
+    </div>
+
+    <div class="form-field">
+      <label for="email">Email (required)</label>
+      <p class="field-hint" id="email-hint">
+        Enter an email address, for example alex@example.com.
+      </p>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        autocomplete="email"
+        aria-describedby="email-hint"
+        required
+      />
+    </div>
+
+    <div class="form-field">
+      <label for="comments">Comments (required)</label>
+      <p class="field-hint" id="comments-hint">
+        Enter 10–1,000 characters about your question or project.
+      </p>
+      <textarea
+        id="comments"
+        name="comments"
+        rows="6"
+        minlength="10"
+        maxlength="1000"
+        aria-describedby="comments-hint"
+        required
+      ></textarea>
+    </div>
+
+    <input type="hidden" name="possible_bot" value="true" />
+    <button type="submit">Send message</button>
+  </form>
+</BaseLayout>

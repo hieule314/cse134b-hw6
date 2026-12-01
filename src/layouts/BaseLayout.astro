@@ -1,0 +1,31 @@
+---
+import Footer from "../components/Footer.astro";
+import Navigation from "../components/Navigation.astro";
+import { sitePath } from "../site-path.js";
+
+const { title, description, pageId, bodyClass, mainClass, scripts = [] } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" href={sitePath("/assets/images/favicon-hieu.png")} type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href={sitePath("/assets/images/apple-touch-icon.png")} />
+    <link rel="stylesheet" href={sitePath("/styles.css")} />
+    <script is:inline src={sitePath("/theme.js")} defer></script>
+    <script is:inline src={sitePath("/portfolio.js")} defer></script>
+    {scripts.map((script) => <script is:inline src={sitePath(script)} defer></script>)}
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <Navigation pageId={pageId} />
+    <main id="main-content" class={mainClass} tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
