@@ -33,7 +33,7 @@ ${scriptTags}  </head>
     ${navigation(pageId)}
     <main id="main-content"${mainClass ? ` class="${escapeHtml(mainClass)}"` : ""} tabindex="-1">
 ${content}    </main>
-    ${footer}
+    ${footer(pageId)}
   </body>
 </html>
 `;

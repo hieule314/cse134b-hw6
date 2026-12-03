@@ -351,13 +351,10 @@ main.home-page { padding-block: 0; }
 .project-kind { color: var(--muted); font: 0.65rem/1.7 var(--mono-font); text-transform: uppercase; letter-spacing: 0.04em; }
 .project-copy h2 { font-size: clamp(2.7rem, 4vw, 4rem); }
 .project-question { color: var(--forest); font-size: 1.1rem; line-height: 1.5; }
-.project-copy > p:not(.project-question):not(.project-kind):not(.project-recognition) { color: var(--muted); font-size: 0.95rem; }
+.project-copy > p:not(.project-question):not(.project-kind) { color: var(--muted); font-size: 0.95rem; }
 .project-copy h3 { font-size: 1.3rem; margin-top: 1.75rem; margin-bottom: 0.65rem; }
-.project-recognition { color: var(--muted); font: 0.7rem/1.7 var(--mono-font); margin-top: 1rem; }
 .stack-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1.25rem 0; padding: 0; list-style: none; }
 .stack-tags li { margin: 0; padding: 0.3rem 0.55rem; border: 1px solid var(--rule); color: var(--forest); font: 0.65rem/1.6 var(--mono-font); }
-.background-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
-.background-layout > div > p { color: var(--muted); }
 
 /* The original HTML constraints and feedback remain shared by both forms. */
 .contact-form { display: grid; gap: var(--space); max-width: 34rem; }
@@ -461,7 +458,7 @@ dd { margin: 0 0 1rem; }
   .explorer-tree a { gap: 0.35rem; font-size: 0.64rem; min-height: 2.75rem; padding-inline: 0.25rem; }
   .explorer-tree ul { margin-left: 0.35rem; }
   .explorer-folder summary { font-size: 0.7rem; }
-  .about-layout, .project-layout, .background-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .about-layout, .project-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .stage-heading h1 { font-size: 3rem; }
   .work-index a { grid-template-columns: minmax(0, 1fr) 1rem; gap: 0.65rem; padding-block: 1.4rem; }
   .work-index strong { font-size: 2rem; }

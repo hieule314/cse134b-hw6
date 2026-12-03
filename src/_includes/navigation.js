@@ -16,16 +16,16 @@ export default function navigation(pageId) {
       <details class="explorer-folder" open>
         <summary>portfolio/</summary>
         <ul>
-          <li><a href="/"${currentPage("index")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Home</a></li>
-          <li><a href="${pageId === "index" ? "#about" : "/#about"}"><span class="file-icon" aria-hidden="true">&lt;&gt;</span>About me</a></li>
-          <li><a href="/projects.html"${currentPage("projects")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Projects</a></li>
-          <li><a href="/contact.html"${currentPage("contact")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Contact</a></li>
+          <li><a href="/" aria-label="index.html (Home)"${currentPage("index")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>index.html</a></li>
+          <li><a href="${pageId === "index" ? "#about" : "/#about"}" aria-label="about.html (About me)"><span class="file-icon" aria-hidden="true">&lt;&gt;</span>about.html</a></li>
+          <li><a href="/projects.html"${currentPage("projects")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>projects.html</a></li>
+          <li><a href="/contact.html"${currentPage("contact")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>contact.html</a></li>
         </ul>
       </details>
       <details class="explorer-folder" open>
         <summary>coursework/</summary>
         <ul>
-          <li><a href="/experiments.html"${currentPage("experiments")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>Experiments</a></li>
+          <li><a href="/experiments.html"${currentPage("experiments")}><span class="file-icon" aria-hidden="true">&lt;&gt;</span>experiments.html</a></li>
         </ul>
       </details>
     </nav>
