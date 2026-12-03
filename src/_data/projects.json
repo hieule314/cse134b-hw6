@@ -21,6 +21,7 @@
   {
     "slug": "reg2schedg",
     "title": "Reg2Schedg",
+    "repository": "Hermano727/Reg2Schedg",
     "summary": "An AI-assisted course planner that starts with a schedule screenshot and adds course and professor information.",
     "kind": "Student tools · AI-assisted planning",
     "question": "How do you turn a schedule screenshot into a course plan?",
