@@ -10,11 +10,11 @@ npm run build
 npm run preview
 ```
 
-Astro writes the full static site to `dist/`. Open [the local preview](http://localhost:8080/) and use the shared navigation to visit Home, Projects, Contact, and Experiments.
+Eleventy writes the full static site to `_site/`. Open [the local preview](http://localhost:8080/) and use the shared navigation to visit Home, Projects, Contact, and Experiments.
 
 ## Shared layout rebuild check
 
-Each page keeps its main content in a file under `src/pages/`. Astro wraps those pages with `src/layouts/BaseLayout.astro` at build time. The layout imports the shared navigation and footer from `src/components/Navigation.astro` and `src/components/Footer.astro`. To reproduce the check, edit the footer and run `npm run build`. Refresh Home (`/`), Projects (`/projects.html`), and Contact (`/contact.html`) in the local preview to see the edit on all three pages.
+Each page keeps its main content in an HTML file under `src/`. Eleventy uses the JavaScript layout in `src/_includes/base.11ty.js` to wrap those pages at build time. The layout imports the shared navigation and footer from `src/_includes/navigation.js` and `src/_includes/footer.js`. To reproduce the check, edit the footer, run `npm run build`, and refresh the Home (`/`), Projects (`/projects.html`), and Contact (`/contact.html`) pages. All three use the same footer include.
 
 ## Experiments
 
