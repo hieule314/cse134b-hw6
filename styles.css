@@ -300,6 +300,35 @@ main.home-page { padding-block: 0; }
 .work-summary { display: block; margin-top: 0.6rem; color: var(--muted); font-size: 0.85rem; }
 .work-arrow { color: var(--forest); font-size: 1.6rem; }
 .work-index a:hover { background: color-mix(in srgb, var(--forest) 6%, transparent); }
+.code-comparison {
+  --comparison-surface: var(--surface);
+  --comparison-text: var(--ink);
+  --comparison-muted: var(--muted);
+  --comparison-accent: var(--forest);
+  --comparison-border: var(--rule);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--comparison-border, #c9c2ae);
+  background: var(--comparison-surface, #fffcf4);
+  color: var(--comparison-text, #35281f);
+}
+.code-comparison-option { display: flex; align-items: center; gap: 0.6rem; width: fit-content; margin-bottom: 0.8rem; cursor: pointer; }
+.code-comparison-option input { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--comparison-accent, #234b39); }
+project-code-comparison { display: block; }
+.code-comparison :is(button, input, a):focus-visible { outline: 3px solid var(--comparison-accent, #234b39); }
+.code-comparison button[aria-disabled="true"] { cursor: wait; }
+.code-comparison-status, .code-comparison-note { margin: 0.6rem 0; color: var(--comparison-muted, #685b4c); font-size: 0.88rem; }
+.code-comparison-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1rem; }
+.code-comparison-card { min-width: 0; padding: 1rem; border: 1px solid var(--comparison-border, #c9c2ae); }
+.code-comparison-card h4 { margin-bottom: 0.6rem; }
+.code-comparison-languages { display: grid; gap: 0.65rem; padding: 0; list-style: none; }
+.code-comparison-languages li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.25rem 0.75rem; margin: 0; }
+.code-comparison-languages li::after {
+  content: "";
+  grid-column: 1 / -1;
+  height: 0.3rem;
+  background: linear-gradient(to right, var(--comparison-accent, #234b39) var(--language-width), var(--comparison-border, #c9c2ae) var(--language-width));
+}
+.code-comparison noscript p { margin: 1rem 0 0; }
 .contact-stage h2 { margin: 0; font-size: clamp(3.5rem, 6vw, 6rem); }
 .contact-stage .actions { margin: 0; }
 .contact-stage .small-note { margin: 1rem 0 0; }

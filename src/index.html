@@ -7,6 +7,7 @@ title: "Hieu Le Portfolio"
 description: "Hieu Le — software engineering, AI/ML, and selected projects."
 bodyClass: "portfolio-page"
 mainClass: "home-page"
+scripts: ["/project-code-comparison.js"]
 ---
 <section class="stage hero" id="hello" aria-labelledby="intro-heading">
   <p class="eyebrow">Software engineer · AI/ML</p>
@@ -48,6 +49,32 @@ mainClass: "home-page"
     </li>
     {% endfor %}
   </ul>
+
+  <section class="code-comparison" id="code-comparison" aria-labelledby="code-comparison-heading">
+    <h3 id="code-comparison-heading">Compare project code</h3>
+    <p>See which languages make up each repository before choosing a code sample to explore.</p>
+    <label class="code-comparison-option" for="code-comparison-full" hidden>
+      <input id="code-comparison-full" type="checkbox" aria-controls="project-code-comparison">
+      Show full breakdown
+    </label>
+    <project-code-comparison id="project-code-comparison" view="summary">
+      <button type="button" hidden>Load language comparison</button>
+      <p class="code-comparison-status" role="status"></p>
+      <p class="code-comparison-note" hidden>Percentages are based on the code bytes GitHub counts in each language.</p>
+      <div class="code-comparison-results">
+        {% for project in projects %}
+        {% if project.repository %}
+        <div class="code-comparison-card" data-repository="{{ project.repository | escape }}">
+          <h4>{{ project.title | escape }}</h4>
+          <ul class="code-comparison-languages" aria-label="{{ project.title | escape }} languages" role="list" hidden></ul>
+          <a class="text-link" href="https://github.com/{{ project.repository | escape }}">View {{ project.title | escape }} on GitHub</a>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </div>
+    </project-code-comparison>
+    <noscript><p>Enable JavaScript to load the language comparison, or use the GitHub links above to explore the code.</p></noscript>
+  </section>
 </section>
 
 <section class="stage experience-section" id="experience" aria-labelledby="experience-heading">

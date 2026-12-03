@@ -2,6 +2,7 @@
   {
     "slug": "watchtower",
     "title": "WatchTower",
+    "repository": "cse110-sp26-group09/Watchtower-Course-Project",
     "summary": "A browser monitoring dashboard for errors, performance metrics, and user events.",
     "kind": "Developer tools · Web application",
     "question": "What happens after your software goes live?",
@@ -38,6 +39,7 @@
   {
     "slug": "splitr",
     "title": "Splitr",
+    "repository": "Hermano727/diamondhacks25",
     "summary": "A mobile receipt scanner that turns a photo into itemized expenses for groups.",
     "kind": "Mobile application · OCR & AI",
     "question": "How do you split expenses from a receipt photo?",
