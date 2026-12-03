@@ -36,19 +36,7 @@ scripts: ["/project-code-comparison.js"]
     <p class="eyebrow">Projects</p>
     <h2 id="work-heading">Selected Work</h2>
   </header>
-  <ul class="work-index">
-    {% for project in projects %}
-    <li>
-      <a href="/projects/{{ project.slug | url_encode }}/">
-        <span>
-          <strong>{{ project.title | escape }}</strong>
-          <span class="work-summary">{{ project.summary | escape }}</span>
-        </span>
-        <span class="work-arrow" aria-hidden="true">↗</span>
-      </a>
-    </li>
-    {% endfor %}
-  </ul>
+  <div><a class="button-link" href="/projects/">Browse projects <span aria-hidden="true">↗</span></a></div>
 
   <section class="code-comparison" id="code-comparison" aria-labelledby="code-comparison-heading">
     <h3 id="code-comparison-heading">Compare project code</h3>
@@ -174,5 +162,5 @@ scripts: ["/project-code-comparison.js"]
     <li><a class="contact-key" href="https://www.linkedin.com/in/hieule314/" aria-label="Hieu Le on LinkedIn"><span class="keycap" aria-hidden="true"><span class="keycap-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1.5"></rect><path d="M7.5 11v6M11 17v-6M11 13.5c0-3.5 5.5-3.5 5.5 0V17"></path><circle cx="7.5" cy="7.5" r="1" fill="currentColor" stroke="none"></circle></svg></span></span><span class="contact-key-label">LinkedIn</span></a></li>
     <li><a class="contact-key" href="mailto:hieule314159@gmail.com" aria-label="Email Hieu Le"><span class="keycap" aria-hidden="true"><span class="keycap-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="1.5"></rect><path d="m3 6 9 7 9-7"></path></svg></span></span><span class="contact-key-label">Email</span></a></li>
   </ul>
-  <div class="actions"><a class="button-link" href="/contact.html">Contact details <span aria-hidden="true">↗</span></a></div>
+  <div class="actions"><a class="button-link" href="/contact/">Contact details <span aria-hidden="true">↗</span></a></div>
 </section>

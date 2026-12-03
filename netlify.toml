@@ -1,3 +1,28 @@
 [build]
   command = "npm run build"
   publish = "_site"
+
+[[redirects]]
+  from = "/projects.html"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/experiments.html"
+  to = "/experiments/"
+  status = 301
+
+[[redirects]]
+  from = "/form-no-js.html"
+  to = "/form-no-js/"
+  status = 301
+
+[[redirects]]
+  from = "/form-with-js.html"
+  to = "/form-with-js/"
+  status = 301

@@ -4,7 +4,7 @@ export default class ProjectPage {
   data() {
     return {
       layout: "base.11ty.js",
-      pageId: "projects",
+      pageId: "project-detail",
       bodyClass: "portfolio-page",
       pagination: {
         data: "projects",
@@ -27,7 +27,7 @@ export default class ProjectPage {
 
     return `<article class="project-detail" aria-labelledby="project-title">
   <header class="project-detail-heading">
-    <a class="text-link" href="/#selected-work"><span aria-hidden="true">←</span> All projects</a>
+    <a class="text-link" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
     <h1 id="project-title">${title}</h1>
     <p class="project-kind">${escapeHtml(project.kind)}</p>
   </header>

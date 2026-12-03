@@ -1,18 +1,24 @@
 ---
-permalink: "projects.html"
+layout: "base.11ty.js"
+templateEngineOverride: "liquid"
+permalink: "projects/index.html"
+pageId: "projects"
+title: "Projects | Hieu Le"
+description: "Browse Hieu Le’s software projects and read about his contributions."
+bodyClass: "portfolio-page"
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="refresh" content="0; url=./#selected-work" />
-    <title>Projects | Hieu Le</title>
-  </head>
-  <body>
-    <main>
-      <h1>Projects</h1>
-      <p><a href="/#selected-work">Open the project index</a>.</p>
-    </main>
-  </body>
-</html>
+<h1>Projects</h1>
+<ul class="work-index" role="list">
+  {% for project in projects %}
+  <li id="{{ project.slug | escape }}">
+    <a href="/projects/{{ project.slug | url_encode }}/">
+      <span>
+        <strong>{{ project.title | escape }}</strong>
+        <span class="work-summary">{{ project.summary | escape }}</span>
+      </span>
+      <span class="work-arrow" aria-hidden="true">↗</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<div class="actions"><a class="text-link" href="/#code-comparison">Compare project code <span aria-hidden="true">↗</span></a></div>

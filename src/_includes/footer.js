@@ -1,7 +1,8 @@
 export default function footer(pageId) {
-  const resumeLink = pageId === "projects" ? "" : `
+  const isProjectPage = pageId === "projects" || pageId === "project-detail";
+  const resumeLink = isProjectPage ? "" : `
   <a href="/assets/documents/hieu-le-resume.pdf">Resume (PDF)</a>`;
-  const backLink = pageId === "index" || pageId === "projects" ? "" : `
+  const backLink = pageId === "index" || isProjectPage ? "" : `
   <a href="#main-content">Back to main content</a>`;
 
   return `<footer>
