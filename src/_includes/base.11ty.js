@@ -1,7 +1,7 @@
 import navigation from "./navigation.js";
 import footer from "./footer.js";
 
-function escapeHtml(text) {
+export function escapeHtml(text) {
   return text
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")

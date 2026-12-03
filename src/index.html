@@ -1,5 +1,6 @@
 ---
 layout: "base.11ty.js"
+templateEngineOverride: "liquid"
 permalink: "index.html"
 pageId: "index"
 title: "Hieu Le Portfolio"
@@ -29,16 +30,23 @@ mainClass: "home-page"
   </figure>
 </section>
 
-<section class="stage" id="selected-work" aria-labelledby="work-heading">
+<section class="stage" id="selected-work" aria-labelledby="work-heading" tabindex="-1">
   <header class="stage-heading">
     <p class="eyebrow">Projects</p>
     <h2 id="work-heading">Selected Work</h2>
-    <p>A browser monitoring dashboard, an AI-assisted course planner, and a receipt scanner for splitting expenses.</p>
   </header>
   <ul class="work-index">
-    <li><a href="/projects.html#watchtower"><span><strong>WatchTower</strong><span class="work-summary">A clearer picture of what happens after deployment.</span></span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
-    <li><a href="/projects.html#reg2schedg"><span><strong>Reg2Schedg</strong><span class="work-summary">From a schedule screenshot to a course plan.</span></span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
-    <li><a href="/projects.html#splitr"><span><strong>Splitr</strong><span class="work-summary">Less receipt math. Easier shared expenses.</span></span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
+    {% for project in projects %}
+    <li>
+      <a href="/projects/{{ project.slug | url_encode }}/">
+        <span>
+          <strong>{{ project.title | escape }}</strong>
+          <span class="work-summary">{{ project.summary | escape }}</span>
+        </span>
+        <span class="work-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    {% endfor %}
   </ul>
 </section>
 

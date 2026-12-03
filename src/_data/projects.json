@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "watchtower",
+    "title": "WatchTower",
+    "summary": "A browser monitoring dashboard for errors, performance metrics, and user events.",
+    "kind": "Developer tools · Web application",
+    "question": "What happens after your software goes live?",
+    "overview": "WatchTower brings errors, performance metrics, and user events into a single dashboard so developers can follow what happens in the browser.",
+    "contribution": "I led the frontend work, connecting browser SDK telemetry with a Supabase/PostgreSQL backend and Clerk authentication. Jest, Playwright, and GitHub Actions support testing and delivery.",
+    "technologies": ["JavaScript", "HTML & CSS", "Supabase", "PostgreSQL", "Playwright"],
+    "visual": {
+      "className": "art-watchtower",
+      "label": "Browser → telemetry → dashboard"
+    },
+    "link": {
+      "label": "Try WatchTower",
+      "url": "https://cse110-sp26-group09.github.io/Watchtower-Course-Project/"
+    }
+  },
+  {
+    "slug": "reg2schedg",
+    "title": "Reg2Schedg",
+    "summary": "An AI-assisted course planner that starts with a schedule screenshot and adds course and professor information.",
+    "kind": "Student tools · AI-assisted planning",
+    "question": "How do you turn a schedule screenshot into a course plan?",
+    "overview": "Course planning means piecing together schedules, evaluations, and professor information. Reg2Schedg turns a schedule screenshot into structured data and brings that context into the planning process.",
+    "contribution": "I built a research pipeline with Browser Use and normalized course evaluations in Supabase. The platform combines course logistics, professor ratings, and student sentiment to help students compare options.",
+    "technologies": ["TypeScript", "Python", "SQL", "Supabase"],
+    "visual": {
+      "className": "art-calendar",
+      "label": "Screenshot → course data → plan"
+    },
+    "link": {
+      "label": "Try Reg2Schedg",
+      "url": "https://www.reg2schedg.com/"
+    }
+  },
+  {
+    "slug": "splitr",
+    "title": "Splitr",
+    "summary": "A mobile receipt scanner that turns a photo into itemized expenses for groups.",
+    "kind": "Mobile application · OCR & AI",
+    "question": "How do you split expenses from a receipt photo?",
+    "overview": "Splitr turns receipt photos into structured items for shared expenses. It brings receipt parsing and user history into a cross-platform mobile app.",
+    "contribution": "I developed the React Native app with Expo, using Google Vision OCR and an OpenAI model to structure receipt data. Firebase handles authentication, SMS verification, and saved receipt history.",
+    "technologies": ["React Native", "Expo", "FastAPI", "Firebase", "TypeScript"],
+    "visual": {
+      "className": "art-receipt",
+      "label": "Receipt → items → shared expenses"
+    },
+    "link": {
+      "label": "Try Splitr",
+      "url": "https://github.com/Hermano727/diamondhacks25"
+    }
+  }
+]
